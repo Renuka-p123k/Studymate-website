@@ -1,0 +1,6 @@
+flask
+pypdf2
+transformers
+torch
+datasets
+huggingface_hub
